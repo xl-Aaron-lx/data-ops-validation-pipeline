@@ -1,0 +1,301 @@
+id_cliente,nombre,correo,edad,segmento
+CLI-0001,Carlos Pérez,cliente@correo.com,44,No Definido
+CLI-0002,Carlos Pérez,usuario@gmail.com,44,Nuevo
+CLI-0003,Luis Hernández,usuario@gmail.com,29,Premium
+CLI-0004,Sin Nombre,cliente@correo.com,22,Estándar
+CLI-0005,Luis Hernández,correo_invalido,22,No Definido
+CLI-0006,María García,cliente@correo.com,44,No Definido
+CLI-0007,Sin Nombre,cliente@correo.com,58,Premium
+CLI-0008,Ana López,correo_invalido,22,Estándar
+CLI-0009,Luis Hernández,cliente@correo.com,44,Premium
+CLI-0010,María García,cliente@correo.com,29,Premium
+CLI-0011,Sin Nombre,correo_invalido,35,No Definido
+CLI-0012,Luis Hernández,usuario@gmail.com,35,Estándar
+CLI-0013,Carlos Pérez,cliente@correo.com,29,Premium
+CLI-0014,Luis Hernández,usuario@gmail.com,35,Estándar
+CLI-0015,Ana López,correo_invalido,22,Nuevo
+CLI-0016,Luis Hernández,cliente@correo.com,22,Premium
+CLI-0017,Sin Nombre,cliente@correo.com,29,Premium
+CLI-0018,Sin Nombre,correo_invalido,22,Estándar
+CLI-0019,Luis Hernández,cliente@correo.com,44,Estándar
+CLI-0020,Sin Nombre,correo_invalido,35,Premium
+CLI-0021,Carlos Pérez,usuario@gmail.com,35,Premium
+CLI-0022,Luis Hernández,correo_invalido,22,Estándar
+CLI-0023,Carlos Pérez,cliente@correo.com,29,Estándar
+CLI-0024,Carlos Pérez,correo_invalido,44,Premium
+CLI-0025,María García,cliente@correo.com,35,Estándar
+CLI-0026,Luis Hernández,cliente@correo.com,22,Premium
+CLI-0027,Sin Nombre,cliente@correo.com,35,Nuevo
+CLI-0028,Carlos Pérez,cliente@correo.com,35,No Definido
+CLI-0029,María García,usuario@gmail.com,35,Nuevo
+CLI-0030,Luis Hernández,cliente@correo.com,35,Premium
+CLI-0031,Luis Hernández,cliente@correo.com,22,Estándar
+CLI-0032,Ana López,correo_invalido,22,No Definido
+CLI-0033,Ana López,cliente@correo.com,44,Nuevo
+CLI-0034,Carlos Pérez,correo_invalido,29,Estándar
+CLI-0035,Ana López,cliente@correo.com,35,Estándar
+CLI-0036,Carlos Pérez,usuario@gmail.com,35,Nuevo
+CLI-0037,Sin Nombre,usuario@gmail.com,22,Estándar
+CLI-0038,Carlos Pérez,cliente@correo.com,44,Premium
+CLI-0039,Ana López,cliente@correo.com,29,Estándar
+CLI-0040,Sin Nombre,cliente@correo.com,35,Nuevo
+CLI-0041,Ana López,usuario@gmail.com,44,Nuevo
+CLI-0042,Carlos Pérez,cliente@correo.com,35,Premium
+CLI-0043,María García,cliente@correo.com,58,Estándar
+CLI-0044,Luis Hernández,cliente@correo.com,44,Estándar
+CLI-0045,Ana López,cliente@correo.com,44,Premium
+CLI-0046,Carlos Pérez,cliente@correo.com,35,Estándar
+CLI-0047,Sin Nombre,usuario@gmail.com,29,Premium
+CLI-0048,Ana López,cliente@correo.com,22,Estándar
+CLI-0049,Ana López,cliente@correo.com,29,Nuevo
+CLI-0050,Luis Hernández,usuario@gmail.com,29,Estándar
+CLI-0051,Carlos Pérez,usuario@gmail.com,44,No Definido
+CLI-0052,María García,cliente@correo.com,44,No Definido
+CLI-0053,Sin Nombre,cliente@correo.com,35,No Definido
+CLI-0054,Carlos Pérez,cliente@correo.com,22,Premium
+CLI-0055,Sin Nombre,correo_invalido,44,Estándar
+CLI-0056,Ana López,cliente@correo.com,29,Estándar
+CLI-0057,Luis Hernández,correo_invalido,44,Estándar
+CLI-0058,Luis Hernández,usuario@gmail.com,35,Estándar
+CLI-0059,María García,correo_invalido,29,Estándar
+CLI-0060,Luis Hernández,cliente@correo.com,22,No Definido
+CLI-0061,Ana López,cliente@correo.com,22,Estándar
+CLI-0062,María García,cliente@correo.com,58,Estándar
+CLI-0063,Carlos Pérez,cliente@correo.com,35,No Definido
+CLI-0064,Luis Hernández,usuario@gmail.com,44,Estándar
+CLI-0065,María García,correo_invalido,22,Premium
+CLI-0066,Ana López,correo_invalido,35,Nuevo
+CLI-0067,Sin Nombre,usuario@gmail.com,44,Nuevo
+CLI-0068,Sin Nombre,cliente@correo.com,58,Nuevo
+CLI-0069,Ana López,cliente@correo.com,22,No Definido
+CLI-0070,Ana López,cliente@correo.com,22,Estándar
+CLI-0071,Sin Nombre,correo_invalido,44,No Definido
+CLI-0072,María García,correo_invalido,29,Estándar
+CLI-0073,Sin Nombre,usuario@gmail.com,29,Premium
+CLI-0074,Ana López,cliente@correo.com,22,Premium
+CLI-0075,Luis Hernández,cliente@correo.com,35,Nuevo
+CLI-0076,Carlos Pérez,correo_invalido,35,Nuevo
+CLI-0077,Luis Hernández,cliente@correo.com,35,Nuevo
+CLI-0078,Luis Hernández,usuario@gmail.com,35,Estándar
+CLI-0079,Ana López,usuario@gmail.com,35,Estándar
+CLI-0080,Sin Nombre,correo_invalido,22,Estándar
+CLI-0081,María García,cliente@correo.com,35,Estándar
+CLI-0082,Luis Hernández,cliente@correo.com,29,Estándar
+CLI-0083,Sin Nombre,cliente@correo.com,44,Nuevo
+CLI-0084,María García,cliente@correo.com,29,Premium
+CLI-0085,Luis Hernández,cliente@correo.com,29,Nuevo
+CLI-0086,María García,usuario@gmail.com,22,Estándar
+CLI-0087,Sin Nombre,usuario@gmail.com,29,Nuevo
+CLI-0088,Carlos Pérez,cliente@correo.com,22,Estándar
+CLI-0089,Sin Nombre,cliente@correo.com,22,No Definido
+CLI-0090,Ana López,cliente@correo.com,35,Premium
+CLI-0091,María García,cliente@correo.com,35,No Definido
+CLI-0092,Carlos Pérez,usuario@gmail.com,35,Estándar
+CLI-0093,María García,cliente@correo.com,35,Nuevo
+CLI-0094,María García,cliente@correo.com,35,Estándar
+CLI-0095,Luis Hernández,cliente@correo.com,35,Nuevo
+CLI-0096,Ana López,correo_invalido,58,No Definido
+CLI-0097,María García,correo_invalido,29,Estándar
+CLI-0098,Sin Nombre,cliente@correo.com,29,Estándar
+CLI-0099,Sin Nombre,correo_invalido,35,Nuevo
+CLI-0100,Luis Hernández,usuario@gmail.com,44,Estándar
+CLI-0101,Ana López,correo_invalido,44,No Definido
+CLI-0102,Ana López,cliente@correo.com,29,Estándar
+CLI-0103,Sin Nombre,correo_invalido,22,No Definido
+CLI-0104,Carlos Pérez,correo_invalido,44,Estándar
+CLI-0105,Luis Hernández,correo_invalido,22,No Definido
+CLI-0106,Luis Hernández,correo_invalido,35,Premium
+CLI-0107,Sin Nombre,correo_invalido,44,Premium
+CLI-0108,Sin Nombre,cliente@correo.com,44,Premium
+CLI-0109,Carlos Pérez,usuario@gmail.com,58,Nuevo
+CLI-0110,Carlos Pérez,correo_invalido,35,Nuevo
+CLI-0111,Ana López,usuario@gmail.com,35,Nuevo
+CLI-0112,Luis Hernández,cliente@correo.com,44,No Definido
+CLI-0113,Luis Hernández,usuario@gmail.com,44,Nuevo
+CLI-0114,Sin Nombre,usuario@gmail.com,29,Estándar
+CLI-0115,Ana López,cliente@correo.com,22,Premium
+CLI-0116,Luis Hernández,usuario@gmail.com,29,No Definido
+CLI-0117,Ana López,correo_invalido,35,Premium
+CLI-0118,Ana López,usuario@gmail.com,44,Nuevo
+CLI-0119,Sin Nombre,cliente@correo.com,58,No Definido
+CLI-0120,Ana López,cliente@correo.com,29,Estándar
+CLI-0121,Carlos Pérez,correo_invalido,22,Estándar
+CLI-0122,Carlos Pérez,cliente@correo.com,35,Nuevo
+CLI-0123,María García,usuario@gmail.com,22,Nuevo
+CLI-0124,Sin Nombre,cliente@correo.com,35,Estándar
+CLI-0125,María García,correo_invalido,35,Estándar
+CLI-0126,Carlos Pérez,cliente@correo.com,35,Estándar
+CLI-0127,María García,correo_invalido,22,Nuevo
+CLI-0128,Sin Nombre,cliente@correo.com,22,Nuevo
+CLI-0129,Sin Nombre,cliente@correo.com,22,Premium
+CLI-0130,Ana López,cliente@correo.com,35,No Definido
+CLI-0131,Luis Hernández,cliente@correo.com,35,No Definido
+CLI-0132,Ana López,correo_invalido,29,Premium
+CLI-0133,Sin Nombre,correo_invalido,44,No Definido
+CLI-0134,Carlos Pérez,cliente@correo.com,58,Estándar
+CLI-0135,Carlos Pérez,usuario@gmail.com,22,No Definido
+CLI-0136,Ana López,cliente@correo.com,35,No Definido
+CLI-0137,Sin Nombre,usuario@gmail.com,44,Premium
+CLI-0138,Carlos Pérez,usuario@gmail.com,29,Estándar
+CLI-0139,Sin Nombre,correo_invalido,29,No Definido
+CLI-0140,Carlos Pérez,cliente@correo.com,44,No Definido
+CLI-0141,Sin Nombre,usuario@gmail.com,35,Estándar
+CLI-0142,María García,cliente@correo.com,58,Premium
+CLI-0143,Sin Nombre,correo_invalido,35,Estándar
+CLI-0144,Sin Nombre,cliente@correo.com,44,Premium
+CLI-0145,Ana López,correo_invalido,29,Estándar
+CLI-0146,María García,usuario@gmail.com,44,Premium
+CLI-0147,Luis Hernández,usuario@gmail.com,35,Estándar
+CLI-0148,Ana López,cliente@correo.com,29,Estándar
+CLI-0149,Luis Hernández,correo_invalido,44,Premium
+CLI-0150,Carlos Pérez,cliente@correo.com,35,Nuevo
+CLI-0151,Luis Hernández,correo_invalido,29,Premium
+CLI-0152,Sin Nombre,cliente@correo.com,35,No Definido
+CLI-0153,Luis Hernández,cliente@correo.com,22,No Definido
+CLI-0154,Ana López,correo_invalido,29,Nuevo
+CLI-0155,Ana López,cliente@correo.com,22,Estándar
+CLI-0156,Luis Hernández,cliente@correo.com,58,Nuevo
+CLI-0157,Ana López,cliente@correo.com,44,No Definido
+CLI-0158,Ana López,cliente@correo.com,29,Nuevo
+CLI-0159,Luis Hernández,usuario@gmail.com,44,Premium
+CLI-0160,María García,correo_invalido,29,Nuevo
+CLI-0161,María García,cliente@correo.com,58,Estándar
+CLI-0162,Carlos Pérez,cliente@correo.com,35,Premium
+CLI-0163,Ana López,cliente@correo.com,35,Estándar
+CLI-0164,Luis Hernández,cliente@correo.com,35,No Definido
+CLI-0165,Ana López,usuario@gmail.com,29,No Definido
+CLI-0166,Sin Nombre,correo_invalido,22,Nuevo
+CLI-0167,Ana López,cliente@correo.com,35,Premium
+CLI-0168,Ana López,cliente@correo.com,35,Estándar
+CLI-0169,María García,cliente@correo.com,29,Premium
+CLI-0170,Luis Hernández,usuario@gmail.com,22,No Definido
+CLI-0171,Ana López,correo_invalido,29,Premium
+CLI-0172,María García,cliente@correo.com,35,Estándar
+CLI-0173,Carlos Pérez,cliente@correo.com,22,Nuevo
+CLI-0174,María García,correo_invalido,44,Estándar
+CLI-0175,María García,correo_invalido,35,Premium
+CLI-0176,María García,cliente@correo.com,35,Estándar
+CLI-0177,Ana López,cliente@correo.com,29,No Definido
+CLI-0178,Ana López,cliente@correo.com,35,Nuevo
+CLI-0179,Carlos Pérez,correo_invalido,22,Nuevo
+CLI-0180,Sin Nombre,cliente@correo.com,35,Premium
+CLI-0181,Sin Nombre,cliente@correo.com,35,Nuevo
+CLI-0182,Sin Nombre,correo_invalido,29,Premium
+CLI-0183,Carlos Pérez,cliente@correo.com,44,Premium
+CLI-0184,Sin Nombre,usuario@gmail.com,35,Estándar
+CLI-0185,Sin Nombre,cliente@correo.com,44,Nuevo
+CLI-0186,María García,cliente@correo.com,22,Premium
+CLI-0187,Ana López,correo_invalido,58,Estándar
+CLI-0188,Ana López,cliente@correo.com,35,Estándar
+CLI-0189,María García,correo_invalido,44,Estándar
+CLI-0190,María García,correo_invalido,35,Estándar
+CLI-0191,María García,cliente@correo.com,22,Premium
+CLI-0192,Ana López,usuario@gmail.com,35,No Definido
+CLI-0193,Sin Nombre,cliente@correo.com,44,No Definido
+CLI-0194,María García,correo_invalido,35,No Definido
+CLI-0195,Carlos Pérez,cliente@correo.com,35,Estándar
+CLI-0196,María García,correo_invalido,29,Premium
+CLI-0197,Luis Hernández,cliente@correo.com,22,Nuevo
+CLI-0198,María García,cliente@correo.com,29,Estándar
+CLI-0199,Ana López,usuario@gmail.com,22,Estándar
+CLI-0200,María García,usuario@gmail.com,44,Premium
+CLI-0201,Luis Hernández,cliente@correo.com,29,Estándar
+CLI-0202,Carlos Pérez,cliente@correo.com,22,Estándar
+CLI-0203,Sin Nombre,usuario@gmail.com,35,Estándar
+CLI-0204,María García,correo_invalido,35,Estándar
+CLI-0205,Luis Hernández,cliente@correo.com,35,No Definido
+CLI-0206,Luis Hernández,cliente@correo.com,35,Premium
+CLI-0207,Carlos Pérez,cliente@correo.com,29,Estándar
+CLI-0208,Ana López,correo_invalido,58,Premium
+CLI-0209,María García,cliente@correo.com,35,No Definido
+CLI-0210,Luis Hernández,cliente@correo.com,22,Premium
+CLI-0211,Carlos Pérez,usuario@gmail.com,35,Estándar
+CLI-0212,Sin Nombre,cliente@correo.com,35,Estándar
+CLI-0213,Luis Hernández,cliente@correo.com,29,Premium
+CLI-0214,Carlos Pérez,cliente@correo.com,29,Nuevo
+CLI-0215,Ana López,cliente@correo.com,22,Premium
+CLI-0216,Ana López,cliente@correo.com,22,Estándar
+CLI-0217,Luis Hernández,correo_invalido,35,No Definido
+CLI-0218,Luis Hernández,cliente@correo.com,35,No Definido
+CLI-0219,María García,correo_invalido,22,Estándar
+CLI-0220,Carlos Pérez,usuario@gmail.com,35,Estándar
+CLI-0221,Luis Hernández,usuario@gmail.com,58,Estándar
+CLI-0222,María García,cliente@correo.com,35,No Definido
+CLI-0223,María García,cliente@correo.com,58,No Definido
+CLI-0224,Luis Hernández,cliente@correo.com,22,Estándar
+CLI-0225,Ana López,cliente@correo.com,35,Estándar
+CLI-0226,Carlos Pérez,cliente@correo.com,44,No Definido
+CLI-0227,Carlos Pérez,usuario@gmail.com,58,Estándar
+CLI-0228,Ana López,cliente@correo.com,58,No Definido
+CLI-0229,Luis Hernández,cliente@correo.com,29,Premium
+CLI-0230,Carlos Pérez,cliente@correo.com,35,Nuevo
+CLI-0231,Luis Hernández,usuario@gmail.com,22,Premium
+CLI-0232,Luis Hernández,cliente@correo.com,35,No Definido
+CLI-0233,María García,correo_invalido,35,Nuevo
+CLI-0234,Ana López,cliente@correo.com,22,Nuevo
+CLI-0235,Luis Hernández,correo_invalido,44,No Definido
+CLI-0236,Sin Nombre,correo_invalido,22,No Definido
+CLI-0237,Ana López,cliente@correo.com,35,Estándar
+CLI-0238,Carlos Pérez,cliente@correo.com,35,No Definido
+CLI-0239,María García,cliente@correo.com,35,Estándar
+CLI-0240,Carlos Pérez,cliente@correo.com,35,No Definido
+CLI-0241,Carlos Pérez,usuario@gmail.com,44,Estándar
+CLI-0242,Ana López,usuario@gmail.com,35,No Definido
+CLI-0243,Carlos Pérez,usuario@gmail.com,58,Estándar
+CLI-0244,Luis Hernández,usuario@gmail.com,35,Estándar
+CLI-0245,Carlos Pérez,cliente@correo.com,22,Premium
+CLI-0246,María García,cliente@correo.com,35,Estándar
+CLI-0247,María García,usuario@gmail.com,22,Estándar
+CLI-0248,Sin Nombre,cliente@correo.com,58,Estándar
+CLI-0249,María García,usuario@gmail.com,29,No Definido
+CLI-0250,Carlos Pérez,cliente@correo.com,22,No Definido
+CLI-0251,María García,cliente@correo.com,35,Estándar
+CLI-0252,Ana López,correo_invalido,44,Nuevo
+CLI-0253,María García,cliente@correo.com,29,No Definido
+CLI-0254,Luis Hernández,correo_invalido,22,Premium
+CLI-0255,Ana López,correo_invalido,35,Estándar
+CLI-0256,Sin Nombre,usuario@gmail.com,35,Estándar
+CLI-0257,Luis Hernández,usuario@gmail.com,29,Estándar
+CLI-0258,Carlos Pérez,correo_invalido,29,Premium
+CLI-0259,Carlos Pérez,correo_invalido,35,No Definido
+CLI-0260,Carlos Pérez,cliente@correo.com,22,Estándar
+CLI-0261,Luis Hernández,cliente@correo.com,58,Premium
+CLI-0262,Luis Hernández,correo_invalido,58,No Definido
+CLI-0263,Luis Hernández,cliente@correo.com,35,Estándar
+CLI-0264,Ana López,cliente@correo.com,29,Estándar
+CLI-0265,Ana López,cliente@correo.com,58,Estándar
+CLI-0266,Carlos Pérez,correo_invalido,35,Nuevo
+CLI-0267,María García,correo_invalido,58,Estándar
+CLI-0268,Carlos Pérez,cliente@correo.com,44,Nuevo
+CLI-0269,Sin Nombre,correo_invalido,58,Estándar
+CLI-0270,Ana López,usuario@gmail.com,35,Nuevo
+CLI-0271,Luis Hernández,usuario@gmail.com,35,Estándar
+CLI-0272,Ana López,correo_invalido,35,No Definido
+CLI-0273,Luis Hernández,usuario@gmail.com,35,Nuevo
+CLI-0274,Sin Nombre,cliente@correo.com,44,Nuevo
+CLI-0275,Sin Nombre,usuario@gmail.com,29,Estándar
+CLI-0276,Ana López,cliente@correo.com,44,Nuevo
+CLI-0277,Luis Hernández,correo_invalido,35,Premium
+CLI-0278,Sin Nombre,correo_invalido,29,Estándar
+CLI-0279,Carlos Pérez,cliente@correo.com,22,Premium
+CLI-0280,Carlos Pérez,cliente@correo.com,44,Estándar
+CLI-0281,Luis Hernández,usuario@gmail.com,58,Nuevo
+CLI-0282,Ana López,cliente@correo.com,35,Premium
+CLI-0283,Sin Nombre,correo_invalido,29,Nuevo
+CLI-0284,Ana López,cliente@correo.com,44,Estándar
+CLI-0285,Carlos Pérez,cliente@correo.com,22,Nuevo
+CLI-0286,Sin Nombre,correo_invalido,35,Premium
+CLI-0287,Ana López,usuario@gmail.com,22,Premium
+CLI-0288,María García,usuario@gmail.com,29,Nuevo
+CLI-0289,Luis Hernández,cliente@correo.com,29,Estándar
+CLI-0290,Luis Hernández,usuario@gmail.com,29,Estándar
+CLI-0291,María García,correo_invalido,22,Estándar
+CLI-0292,Carlos Pérez,correo_invalido,29,Nuevo
+CLI-0293,Sin Nombre,usuario@gmail.com,35,Estándar
+CLI-0294,Luis Hernández,correo_invalido,35,Premium
+CLI-0295,María García,cliente@correo.com,29,No Definido
+CLI-0296,María García,cliente@correo.com,58,No Definido
+CLI-0297,Carlos Pérez,usuario@gmail.com,22,Nuevo
+CLI-0298,Carlos Pérez,cliente@correo.com,35,Estándar
+CLI-0299,Ana López,usuario@gmail.com,22,Estándar
+CLI-0300,Luis Hernández,cliente@correo.com,22,Estándar

@@ -1,0 +1,401 @@
+id_envio,origen,destino,estatus,dias_entrega,costo_flete
+ENV-0001,CDMX,Mérida,Entregado,3,1377.41
+ENV-0002,GDL,Mérida,Entregado,2,609.71
+ENV-0003,GDL,Oaxaca,Entregado,2,706.18
+ENV-0004,GDL,Mérida,Sin Estatus,1,417.18
+ENV-0005,MTY,Desconocido,En tránsito,10,943.99
+ENV-0006,CDMX,Desconocido,Sin Estatus,5,940.83
+ENV-0007,DESCONOCIDO,Oaxaca,Retrasado,2,633.64
+ENV-0008,GDL,Puebla,Retrasado,3,579.59
+ENV-0009,GDL,Puebla,Retrasado,2,1341.25
+ENV-0010,GDL,Mérida,Sin Estatus,1,648.93
+ENV-0011,CDMX,Mérida,Entregado,3,801.03
+ENV-0012,MTY,Mérida,En tránsito,3,510.96
+ENV-0013,CDMX,Puebla,Retrasado,2,1205.74
+ENV-0014,CDMX,Querétaro,Retrasado,2,668.48
+ENV-0015,CDMX,Desconocido,Retrasado,3,828.78
+ENV-0016,CDMX,Querétaro,En tránsito,3,469.63
+ENV-0017,CDMX,Querétaro,Retrasado,3,1482.97
+ENV-0018,MTY,Puebla,En tránsito,3,522.26
+ENV-0019,DESCONOCIDO,Querétaro,Retrasado,5,1183.62
+ENV-0020,GDL,Oaxaca,Sin Estatus,2,709.94
+ENV-0021,CDMX,Mérida,Sin Estatus,5,404.58
+ENV-0022,CDMX,Oaxaca,En tránsito,3,1223.61
+ENV-0023,CDMX,Desconocido,Sin Estatus,10,580.38
+ENV-0024,DESCONOCIDO,Mérida,En tránsito,10,1313.97
+ENV-0025,GDL,Querétaro,Sin Estatus,2,1383.05
+ENV-0026,DESCONOCIDO,Desconocido,Sin Estatus,2,1306.56
+ENV-0027,GDL,Mérida,En tránsito,2,168.31
+ENV-0028,GDL,Querétaro,Entregado,3,1206.58
+ENV-0029,GDL,Oaxaca,Sin Estatus,2,687.65
+ENV-0030,MTY,Mérida,Retrasado,1,1325.74
+ENV-0031,DESCONOCIDO,Querétaro,Entregado,3,1000.38
+ENV-0032,CDMX,Oaxaca,En tránsito,10,1270.43
+ENV-0033,GDL,Desconocido,Entregado,2,809.22
+ENV-0034,MTY,Desconocido,Entregado,2,858.34
+ENV-0035,CDMX,Desconocido,Entregado,5,319.25
+ENV-0036,DESCONOCIDO,Desconocido,Sin Estatus,3,1201.9
+ENV-0037,CDMX,Puebla,Sin Estatus,1,698.76
+ENV-0038,GDL,Mérida,Retrasado,3,810.11
+ENV-0039,CDMX,Mérida,Entregado,3,1203.43
+ENV-0040,CDMX,Puebla,Entregado,2,946.41
+ENV-0041,GDL,Querétaro,Sin Estatus,2,397.52
+ENV-0042,GDL,Querétaro,Entregado,2,934.52
+ENV-0043,DESCONOCIDO,Desconocido,Sin Estatus,1,682.53
+ENV-0044,GDL,Oaxaca,Sin Estatus,2,767.95
+ENV-0045,DESCONOCIDO,Querétaro,Entregado,2,159.07
+ENV-0046,DESCONOCIDO,Oaxaca,Entregado,5,409.84
+ENV-0047,DESCONOCIDO,Mérida,Sin Estatus,2,507.83
+ENV-0048,GDL,Oaxaca,En tránsito,2,1103.88
+ENV-0049,MTY,Mérida,Sin Estatus,2,135.86
+ENV-0050,DESCONOCIDO,Puebla,Sin Estatus,3,684.11
+ENV-0051,DESCONOCIDO,Puebla,Retrasado,2,1395.16
+ENV-0052,MTY,Desconocido,Retrasado,5,274.4
+ENV-0053,CDMX,Querétaro,Retrasado,3,832.67
+ENV-0054,DESCONOCIDO,Desconocido,En tránsito,1,1205.4
+ENV-0055,GDL,Mérida,En tránsito,2,1420.69
+ENV-0056,GDL,Desconocido,Sin Estatus,3,1150.55
+ENV-0057,GDL,Oaxaca,Retrasado,10,1114.38
+ENV-0058,CDMX,Mérida,En tránsito,2,1260.55
+ENV-0059,CDMX,Puebla,Entregado,10,735.76
+ENV-0060,GDL,Querétaro,Sin Estatus,3,1232.07
+ENV-0061,GDL,Mérida,Entregado,1,130.99
+ENV-0062,GDL,Mérida,Sin Estatus,2,1395.89
+ENV-0063,MTY,Oaxaca,Entregado,3,731.76
+ENV-0064,CDMX,Querétaro,Retrasado,2,883.66
+ENV-0065,MTY,Puebla,Entregado,3,471.74
+ENV-0066,GDL,Mérida,Retrasado,1,1144.69
+ENV-0067,GDL,Mérida,Entregado,3,225.76
+ENV-0068,DESCONOCIDO,Oaxaca,Entregado,2,1324.24
+ENV-0069,MTY,Desconocido,Sin Estatus,2,1262.8
+ENV-0070,GDL,Puebla,Retrasado,2,418.16
+ENV-0071,GDL,Querétaro,Sin Estatus,3,1236.87
+ENV-0072,CDMX,Mérida,En tránsito,2,1205.17
+ENV-0073,MTY,Mérida,Retrasado,2,992.46
+ENV-0074,DESCONOCIDO,Puebla,Entregado,2,635.46
+ENV-0075,MTY,Desconocido,Retrasado,1,494.67
+ENV-0076,GDL,Mérida,Sin Estatus,2,439.86
+ENV-0077,DESCONOCIDO,Puebla,Entregado,1,559.68
+ENV-0078,GDL,Oaxaca,Retrasado,1,1366.91
+ENV-0079,CDMX,Desconocido,Entregado,10,227.14
+ENV-0080,GDL,Querétaro,En tránsito,5,1263.84
+ENV-0081,CDMX,Mérida,Entregado,2,601.47
+ENV-0082,CDMX,Puebla,En tránsito,3,839.81
+ENV-0083,CDMX,Oaxaca,Retrasado,2,1216.39
+ENV-0084,GDL,Querétaro,Sin Estatus,2,1340.44
+ENV-0085,GDL,Puebla,Sin Estatus,2,595.8
+ENV-0086,MTY,Puebla,Entregado,2,757.34
+ENV-0087,CDMX,Querétaro,Sin Estatus,10,692.03
+ENV-0088,GDL,Oaxaca,Entregado,5,138.29
+ENV-0089,MTY,Oaxaca,Sin Estatus,2,528.4
+ENV-0090,CDMX,Desconocido,Entregado,2,753.68
+ENV-0091,CDMX,Mérida,Retrasado,2,687.31
+ENV-0092,MTY,Querétaro,Retrasado,5,1116.26
+ENV-0093,CDMX,Querétaro,Sin Estatus,2,651.03
+ENV-0094,CDMX,Querétaro,En tránsito,5,795.34
+ENV-0095,GDL,Oaxaca,Retrasado,10,712.86
+ENV-0096,DESCONOCIDO,Mérida,Sin Estatus,3,1142.06
+ENV-0097,MTY,Desconocido,Entregado,10,1310.9
+ENV-0098,MTY,Puebla,Sin Estatus,5,854.01
+ENV-0099,CDMX,Puebla,Retrasado,2,1209.42
+ENV-0100,CDMX,Querétaro,Entregado,3,529.57
+ENV-0101,GDL,Mérida,Sin Estatus,10,867.09
+ENV-0102,CDMX,Oaxaca,Entregado,1,596.42
+ENV-0103,GDL,Mérida,Entregado,10,691.6
+ENV-0104,GDL,Mérida,Entregado,1,1130.73
+ENV-0105,DESCONOCIDO,Oaxaca,En tránsito,3,1336.69
+ENV-0106,CDMX,Querétaro,Entregado,10,287.66
+ENV-0107,CDMX,Mérida,Entregado,2,995.8
+ENV-0108,CDMX,Puebla,Retrasado,2,923.36
+ENV-0109,DESCONOCIDO,Oaxaca,Retrasado,2,283.41
+ENV-0110,GDL,Desconocido,En tránsito,10,412.41
+ENV-0111,CDMX,Querétaro,Entregado,1,549.18
+ENV-0112,DESCONOCIDO,Oaxaca,Entregado,2,350.36
+ENV-0113,DESCONOCIDO,Desconocido,Entregado,1,456.35
+ENV-0114,CDMX,Desconocido,En tránsito,2,489.29
+ENV-0115,CDMX,Mérida,Entregado,2,583.23
+ENV-0116,GDL,Mérida,Retrasado,2,1154.16
+ENV-0117,CDMX,Mérida,Entregado,3,909.24
+ENV-0118,GDL,Oaxaca,Retrasado,2,1481.02
+ENV-0119,MTY,Oaxaca,Retrasado,3,692.34
+ENV-0120,MTY,Querétaro,Entregado,1,1160.33
+ENV-0121,DESCONOCIDO,Mérida,Retrasado,1,1322.63
+ENV-0122,MTY,Desconocido,En tránsito,1,1056.99
+ENV-0123,GDL,Puebla,Entregado,2,688.37
+ENV-0124,CDMX,Querétaro,Retrasado,2,1159.96
+ENV-0125,GDL,Oaxaca,Sin Estatus,3,401.06
+ENV-0126,GDL,Querétaro,Retrasado,2,572.02
+ENV-0127,GDL,Querétaro,En tránsito,2,874.43
+ENV-0128,GDL,Querétaro,Entregado,3,914.06
+ENV-0129,CDMX,Querétaro,Retrasado,2,150.56
+ENV-0130,DESCONOCIDO,Puebla,Entregado,10,1424.26
+ENV-0131,MTY,Mérida,Sin Estatus,2,1081.35
+ENV-0132,CDMX,Desconocido,Retrasado,10,804.07
+ENV-0133,GDL,Querétaro,Entregado,2,1407.72
+ENV-0134,DESCONOCIDO,Querétaro,Entregado,1,725.95
+ENV-0135,GDL,Querétaro,Sin Estatus,10,1473.0
+ENV-0136,DESCONOCIDO,Mérida,Entregado,5,826.95
+ENV-0137,GDL,Oaxaca,Entregado,2,277.71
+ENV-0138,CDMX,Oaxaca,Entregado,2,1175.43
+ENV-0139,DESCONOCIDO,Puebla,Entregado,1,1056.88
+ENV-0140,DESCONOCIDO,Oaxaca,Retrasado,3,1186.72
+ENV-0141,GDL,Querétaro,Retrasado,2,1432.99
+ENV-0142,GDL,Querétaro,Retrasado,2,1191.56
+ENV-0143,CDMX,Querétaro,Sin Estatus,5,963.64
+ENV-0144,GDL,Puebla,Sin Estatus,3,1303.09
+ENV-0145,GDL,Querétaro,Sin Estatus,2,1049.08
+ENV-0146,CDMX,Oaxaca,En tránsito,2,683.2
+ENV-0147,GDL,Mérida,Sin Estatus,10,1342.16
+ENV-0148,GDL,Mérida,Retrasado,1,426.22
+ENV-0149,DESCONOCIDO,Desconocido,Retrasado,2,1106.2
+ENV-0150,MTY,Oaxaca,En tránsito,2,1336.56
+ENV-0151,GDL,Querétaro,En tránsito,10,1129.22
+ENV-0152,CDMX,Mérida,Sin Estatus,2,1082.24
+ENV-0153,GDL,Oaxaca,Entregado,5,1158.64
+ENV-0154,GDL,Mérida,En tránsito,10,761.78
+ENV-0155,DESCONOCIDO,Querétaro,Entregado,10,1326.36
+ENV-0156,CDMX,Mérida,Retrasado,3,400.74
+ENV-0157,DESCONOCIDO,Desconocido,Entregado,2,295.79
+ENV-0158,CDMX,Desconocido,Retrasado,2,514.0
+ENV-0159,MTY,Mérida,Retrasado,2,853.58
+ENV-0160,GDL,Oaxaca,En tránsito,3,824.58
+ENV-0161,GDL,Oaxaca,En tránsito,1,1252.43
+ENV-0162,MTY,Oaxaca,Entregado,3,678.3
+ENV-0163,CDMX,Mérida,Retrasado,2,788.4
+ENV-0164,DESCONOCIDO,Oaxaca,Entregado,2,138.45
+ENV-0165,MTY,Querétaro,Entregado,10,685.44
+ENV-0166,DESCONOCIDO,Desconocido,Entregado,2,1013.93
+ENV-0167,GDL,Querétaro,Sin Estatus,1,141.4
+ENV-0168,GDL,Oaxaca,Entregado,10,507.62
+ENV-0169,DESCONOCIDO,Querétaro,Sin Estatus,1,406.98
+ENV-0170,CDMX,Oaxaca,Sin Estatus,5,177.94
+ENV-0171,DESCONOCIDO,Mérida,Sin Estatus,5,781.38
+ENV-0172,GDL,Querétaro,Entregado,2,370.78
+ENV-0173,GDL,Mérida,Entregado,10,1145.45
+ENV-0174,MTY,Mérida,Entregado,3,1290.14
+ENV-0175,GDL,Puebla,Entregado,2,872.91
+ENV-0176,GDL,Oaxaca,Retrasado,1,1474.76
+ENV-0177,DESCONOCIDO,Desconocido,En tránsito,2,741.66
+ENV-0178,CDMX,Oaxaca,Entregado,2,828.45
+ENV-0179,CDMX,Desconocido,En tránsito,2,1485.12
+ENV-0180,CDMX,Oaxaca,Entregado,3,439.54
+ENV-0181,GDL,Mérida,Retrasado,3,1420.71
+ENV-0182,CDMX,Querétaro,Retrasado,3,179.12
+ENV-0183,MTY,Querétaro,Retrasado,1,736.01
+ENV-0184,GDL,Puebla,Entregado,2,216.6
+ENV-0185,MTY,Desconocido,Sin Estatus,5,1126.34
+ENV-0186,MTY,Desconocido,Sin Estatus,2,959.6
+ENV-0187,CDMX,Desconocido,En tránsito,2,1095.16
+ENV-0188,GDL,Mérida,Sin Estatus,1,636.78
+ENV-0189,DESCONOCIDO,Desconocido,Sin Estatus,2,629.89
+ENV-0190,GDL,Querétaro,Retrasado,10,182.54
+ENV-0191,CDMX,Mérida,Retrasado,1,602.92
+ENV-0192,CDMX,Oaxaca,En tránsito,1,1402.42
+ENV-0193,DESCONOCIDO,Desconocido,Entregado,2,643.33
+ENV-0194,GDL,Desconocido,En tránsito,5,1267.29
+ENV-0195,GDL,Oaxaca,En tránsito,3,1282.41
+ENV-0196,MTY,Desconocido,Entregado,2,635.07
+ENV-0197,DESCONOCIDO,Oaxaca,Entregado,5,992.14
+ENV-0198,DESCONOCIDO,Mérida,En tránsito,3,251.61
+ENV-0199,GDL,Querétaro,En tránsito,10,263.08
+ENV-0200,MTY,Oaxaca,En tránsito,10,187.15
+ENV-0201,CDMX,Puebla,Sin Estatus,2,921.8
+ENV-0202,CDMX,Oaxaca,Entregado,2,707.98
+ENV-0203,GDL,Desconocido,En tránsito,1,876.28
+ENV-0204,CDMX,Mérida,Retrasado,2,839.08
+ENV-0205,GDL,Mérida,Retrasado,2,603.28
+ENV-0206,GDL,Oaxaca,Sin Estatus,2,1054.91
+ENV-0207,CDMX,Querétaro,Sin Estatus,2,1166.73
+ENV-0208,CDMX,Puebla,Entregado,5,140.19
+ENV-0209,MTY,Mérida,Entregado,3,405.99
+ENV-0210,GDL,Desconocido,Entregado,1,1104.27
+ENV-0211,MTY,Desconocido,Sin Estatus,2,653.54
+ENV-0212,CDMX,Querétaro,Sin Estatus,2,1034.23
+ENV-0213,DESCONOCIDO,Mérida,Sin Estatus,5,598.81
+ENV-0214,DESCONOCIDO,Oaxaca,Retrasado,1,659.24
+ENV-0215,DESCONOCIDO,Desconocido,Sin Estatus,2,338.98
+ENV-0216,GDL,Querétaro,Retrasado,3,476.36
+ENV-0217,DESCONOCIDO,Mérida,Entregado,2,955.47
+ENV-0218,CDMX,Mérida,Entregado,3,717.77
+ENV-0219,MTY,Mérida,Entregado,2,1188.54
+ENV-0220,GDL,Mérida,En tránsito,2,1296.57
+ENV-0221,MTY,Mérida,En tránsito,2,867.47
+ENV-0222,GDL,Desconocido,Entregado,3,1166.41
+ENV-0223,MTY,Querétaro,Entregado,1,543.53
+ENV-0224,CDMX,Mérida,Entregado,3,692.66
+ENV-0225,MTY,Puebla,En tránsito,5,1103.63
+ENV-0226,DESCONOCIDO,Puebla,En tránsito,5,652.97
+ENV-0227,CDMX,Querétaro,Entregado,1,932.14
+ENV-0228,MTY,Oaxaca,Entregado,2,375.81
+ENV-0229,GDL,Oaxaca,Sin Estatus,2,947.68
+ENV-0230,GDL,Oaxaca,Entregado,1,1308.89
+ENV-0231,GDL,Puebla,Sin Estatus,1,1318.72
+ENV-0232,GDL,Oaxaca,Retrasado,1,1119.6
+ENV-0233,CDMX,Desconocido,En tránsito,10,1149.14
+ENV-0234,GDL,Mérida,Entregado,1,889.94
+ENV-0235,CDMX,Puebla,En tránsito,1,926.84
+ENV-0236,GDL,Querétaro,En tránsito,10,304.44
+ENV-0237,GDL,Querétaro,En tránsito,2,732.53
+ENV-0238,DESCONOCIDO,Mérida,Retrasado,1,742.07
+ENV-0239,CDMX,Puebla,Entregado,1,1442.73
+ENV-0240,GDL,Oaxaca,Entregado,1,714.9
+ENV-0241,DESCONOCIDO,Oaxaca,Entregado,2,878.09
+ENV-0242,CDMX,Desconocido,Entregado,3,855.89
+ENV-0243,MTY,Desconocido,Entregado,1,998.73
+ENV-0244,CDMX,Oaxaca,En tránsito,1,1152.56
+ENV-0245,CDMX,Querétaro,Sin Estatus,5,430.56
+ENV-0246,GDL,Querétaro,En tránsito,3,849.64
+ENV-0247,DESCONOCIDO,Desconocido,En tránsito,2,1259.77
+ENV-0248,CDMX,Mérida,Entregado,3,759.1
+ENV-0249,DESCONOCIDO,Oaxaca,En tránsito,2,504.27
+ENV-0250,DESCONOCIDO,Desconocido,Entregado,2,1023.5
+ENV-0251,GDL,Desconocido,Sin Estatus,3,1256.8
+ENV-0252,GDL,Oaxaca,Entregado,2,207.13
+ENV-0253,GDL,Oaxaca,Entregado,2,1191.97
+ENV-0254,CDMX,Querétaro,Sin Estatus,1,1253.87
+ENV-0255,GDL,Mérida,Entregado,5,756.9
+ENV-0256,CDMX,Mérida,Retrasado,1,1476.96
+ENV-0257,GDL,Oaxaca,Entregado,5,1205.66
+ENV-0258,GDL,Puebla,Entregado,3,1187.65
+ENV-0259,DESCONOCIDO,Desconocido,Retrasado,10,1152.02
+ENV-0260,GDL,Desconocido,Retrasado,1,327.84
+ENV-0261,CDMX,Oaxaca,Entregado,3,419.78
+ENV-0262,DESCONOCIDO,Puebla,Retrasado,3,760.31
+ENV-0263,DESCONOCIDO,Querétaro,En tránsito,5,484.33
+ENV-0264,GDL,Oaxaca,Entregado,3,693.03
+ENV-0265,MTY,Oaxaca,Entregado,3,1346.08
+ENV-0266,GDL,Desconocido,Entregado,2,1257.57
+ENV-0267,DESCONOCIDO,Oaxaca,En tránsito,2,989.46
+ENV-0268,CDMX,Oaxaca,Retrasado,2,1304.21
+ENV-0269,DESCONOCIDO,Oaxaca,Sin Estatus,1,1201.61
+ENV-0270,CDMX,Desconocido,Retrasado,2,712.0
+ENV-0271,CDMX,Querétaro,Entregado,5,397.47
+ENV-0272,GDL,Querétaro,Entregado,2,829.6
+ENV-0273,DESCONOCIDO,Oaxaca,Retrasado,2,1136.0
+ENV-0274,GDL,Desconocido,Sin Estatus,10,722.26
+ENV-0275,CDMX,Querétaro,Entregado,10,1040.15
+ENV-0276,GDL,Querétaro,En tránsito,3,250.17
+ENV-0277,GDL,Querétaro,En tránsito,3,1152.25
+ENV-0278,MTY,Desconocido,Sin Estatus,2,1241.54
+ENV-0279,GDL,Desconocido,Entregado,10,1095.44
+ENV-0280,CDMX,Oaxaca,Entregado,3,1454.82
+ENV-0281,CDMX,Mérida,Retrasado,1,1260.78
+ENV-0282,MTY,Querétaro,Entregado,2,1366.27
+ENV-0283,CDMX,Mérida,En tránsito,2,1408.33
+ENV-0284,GDL,Desconocido,Sin Estatus,10,1225.86
+ENV-0285,GDL,Desconocido,Sin Estatus,2,1050.48
+ENV-0286,CDMX,Desconocido,Retrasado,3,127.89
+ENV-0287,CDMX,Mérida,Sin Estatus,2,762.84
+ENV-0288,MTY,Desconocido,Sin Estatus,1,908.2
+ENV-0289,DESCONOCIDO,Oaxaca,Entregado,1,539.56
+ENV-0290,CDMX,Desconocido,Entregado,1,558.98
+ENV-0291,MTY,Puebla,Retrasado,2,1446.4
+ENV-0292,GDL,Mérida,Entregado,1,1350.56
+ENV-0293,GDL,Puebla,Entregado,2,1291.87
+ENV-0294,CDMX,Desconocido,Entregado,2,680.3
+ENV-0295,CDMX,Oaxaca,Entregado,2,138.9
+ENV-0296,GDL,Querétaro,Sin Estatus,10,230.71
+ENV-0297,DESCONOCIDO,Desconocido,Entregado,3,550.83
+ENV-0298,CDMX,Oaxaca,Retrasado,2,141.73
+ENV-0299,GDL,Mérida,Retrasado,2,143.67
+ENV-0300,CDMX,Puebla,Entregado,1,1384.91
+ENV-0301,GDL,Puebla,Sin Estatus,2,1094.5
+ENV-0302,CDMX,Puebla,En tránsito,3,546.36
+ENV-0303,GDL,Mérida,Entregado,1,303.05
+ENV-0304,MTY,Oaxaca,Sin Estatus,2,826.06
+ENV-0305,CDMX,Mérida,Entregado,2,127.38
+ENV-0306,GDL,Puebla,Entregado,2,1415.01
+ENV-0307,CDMX,Desconocido,Retrasado,5,692.44
+ENV-0308,MTY,Querétaro,En tránsito,5,675.22
+ENV-0309,MTY,Mérida,Retrasado,1,659.02
+ENV-0310,CDMX,Mérida,Entregado,5,215.67
+ENV-0311,GDL,Oaxaca,Entregado,5,1000.88
+ENV-0312,GDL,Oaxaca,Entregado,3,1131.54
+ENV-0313,CDMX,Mérida,Entregado,2,1053.05
+ENV-0314,GDL,Puebla,Sin Estatus,2,311.04
+ENV-0315,CDMX,Querétaro,En tránsito,2,918.8
+ENV-0316,CDMX,Oaxaca,Sin Estatus,2,905.89
+ENV-0317,CDMX,Puebla,Sin Estatus,1,1318.41
+ENV-0318,GDL,Desconocido,Entregado,2,643.2
+ENV-0319,GDL,Oaxaca,En tránsito,2,632.65
+ENV-0320,CDMX,Puebla,Entregado,1,973.57
+ENV-0321,CDMX,Puebla,Entregado,3,993.64
+ENV-0322,DESCONOCIDO,Querétaro,Retrasado,2,767.61
+ENV-0323,CDMX,Querétaro,Entregado,3,731.42
+ENV-0324,CDMX,Desconocido,Entregado,1,801.92
+ENV-0325,GDL,Puebla,Sin Estatus,3,1308.24
+ENV-0326,GDL,Puebla,Sin Estatus,2,756.41
+ENV-0327,CDMX,Querétaro,Sin Estatus,3,1417.11
+ENV-0328,GDL,Oaxaca,En tránsito,1,815.53
+ENV-0329,CDMX,Oaxaca,Entregado,3,1429.9
+ENV-0330,MTY,Mérida,Entregado,3,1269.31
+ENV-0331,CDMX,Querétaro,En tránsito,5,620.16
+ENV-0332,DESCONOCIDO,Mérida,Retrasado,3,1311.83
+ENV-0333,CDMX,Querétaro,Entregado,3,271.89
+ENV-0334,CDMX,Desconocido,Entregado,3,1396.57
+ENV-0335,CDMX,Puebla,Entregado,1,991.67
+ENV-0336,DESCONOCIDO,Desconocido,Sin Estatus,3,195.06
+ENV-0337,DESCONOCIDO,Querétaro,Entregado,1,1009.07
+ENV-0338,DESCONOCIDO,Puebla,Entregado,2,1464.46
+ENV-0339,CDMX,Oaxaca,Entregado,1,216.32
+ENV-0340,CDMX,Oaxaca,Sin Estatus,2,885.47
+ENV-0341,CDMX,Mérida,Entregado,3,1151.96
+ENV-0342,GDL,Querétaro,Retrasado,2,1238.16
+ENV-0343,GDL,Querétaro,Retrasado,1,691.08
+ENV-0344,CDMX,Oaxaca,Sin Estatus,3,401.75
+ENV-0345,DESCONOCIDO,Desconocido,Entregado,3,178.43
+ENV-0346,CDMX,Puebla,Entregado,5,920.02
+ENV-0347,CDMX,Desconocido,En tránsito,2,745.02
+ENV-0348,CDMX,Desconocido,Sin Estatus,3,1429.27
+ENV-0349,CDMX,Oaxaca,Entregado,2,203.63
+ENV-0350,MTY,Oaxaca,Sin Estatus,3,1065.85
+ENV-0351,GDL,Oaxaca,En tránsito,3,154.45
+ENV-0352,DESCONOCIDO,Mérida,Sin Estatus,3,356.58
+ENV-0353,GDL,Desconocido,Sin Estatus,2,745.94
+ENV-0354,DESCONOCIDO,Querétaro,En tránsito,1,747.72
+ENV-0355,GDL,Puebla,Entregado,1,1066.27
+ENV-0356,MTY,Mérida,Entregado,1,1376.09
+ENV-0357,CDMX,Querétaro,En tránsito,2,1001.86
+ENV-0358,MTY,Desconocido,Retrasado,3,1435.88
+ENV-0359,MTY,Oaxaca,Entregado,2,1336.63
+ENV-0360,CDMX,Desconocido,Retrasado,2,926.61
+ENV-0361,GDL,Puebla,Entregado,1,1270.63
+ENV-0362,GDL,Mérida,Entregado,5,1006.76
+ENV-0363,CDMX,Mérida,Entregado,3,228.41
+ENV-0364,GDL,Puebla,Sin Estatus,2,1141.98
+ENV-0365,DESCONOCIDO,Querétaro,Retrasado,1,250.97
+ENV-0366,GDL,Querétaro,Entregado,3,939.83
+ENV-0367,DESCONOCIDO,Mérida,Entregado,2,1089.64
+ENV-0368,GDL,Mérida,En tránsito,2,211.81
+ENV-0369,DESCONOCIDO,Oaxaca,Entregado,3,438.5
+ENV-0370,GDL,Querétaro,En tránsito,2,1383.63
+ENV-0371,GDL,Puebla,Entregado,2,970.51
+ENV-0372,DESCONOCIDO,Querétaro,Entregado,5,459.87
+ENV-0373,MTY,Oaxaca,Entregado,3,1073.14
+ENV-0374,GDL,Mérida,Entregado,5,943.55
+ENV-0375,CDMX,Mérida,Entregado,2,812.17
+ENV-0376,CDMX,Oaxaca,En tránsito,3,1467.14
+ENV-0377,GDL,Puebla,Entregado,2,1063.17
+ENV-0378,CDMX,Mérida,Retrasado,5,638.11
+ENV-0379,CDMX,Desconocido,Sin Estatus,2,1224.1
+ENV-0380,CDMX,Mérida,En tránsito,10,1340.72
+ENV-0381,CDMX,Desconocido,Retrasado,1,292.8
+ENV-0382,DESCONOCIDO,Oaxaca,Entregado,10,396.76
+ENV-0383,MTY,Oaxaca,En tránsito,10,418.39
+ENV-0384,GDL,Mérida,Sin Estatus,10,1073.87
+ENV-0385,CDMX,Querétaro,Sin Estatus,3,952.19
+ENV-0386,CDMX,Desconocido,Entregado,2,974.21
+ENV-0387,GDL,Puebla,Entregado,2,1418.27
+ENV-0388,MTY,Mérida,En tránsito,2,1190.76
+ENV-0389,DESCONOCIDO,Puebla,Entregado,3,296.55
+ENV-0390,GDL,Mérida,Entregado,3,599.56
+ENV-0391,CDMX,Querétaro,Entregado,5,720.84
+ENV-0392,MTY,Querétaro,Retrasado,2,666.43
+ENV-0393,CDMX,Querétaro,Sin Estatus,3,1043.65
+ENV-0394,MTY,Querétaro,Entregado,10,1350.81
+ENV-0395,MTY,Oaxaca,Sin Estatus,1,542.35
+ENV-0396,GDL,Oaxaca,Entregado,2,881.59
+ENV-0397,MTY,Desconocido,Retrasado,1,1209.39
+ENV-0398,MTY,Puebla,Entregado,2,694.38
+ENV-0399,GDL,Mérida,Retrasado,1,352.0
+ENV-0400,CDMX,Mérida,Entregado,1,775.43

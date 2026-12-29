@@ -1,0 +1,4 @@
+dataset,registros_iniciales,duplicados_eliminados,valores_invalidos_o_nulos_tratados,registros_finales,tasa_calidad_pct
+Retail,515,15,138,445,86.41
+Logística,410,10,45,400,97.56
+Clientes,312,12,110,300,96.15
